@@ -46,6 +46,11 @@ I enjoy programming and developing projects involving robotics, embedded systems
 
 ## Featured Projects
 
+### 🦾 [Stäubli TX2-60L — Industrial Robotics](https://github.com/santiagoLopez996/staubli_tx60L_ros2)
+Simulation and motion planning of a six-degree-of-freedom industrial robotic manipulator using ROS 2 Jazzy, Gazebo Harmonic, ros2_control and MoveIt 2. The project includes robot modeling with URDF and Xacro, joint trajectory control, inverse kinematics, programmed movements with Python and RGB-D camera integration.
+
+**Technologies:** ROS 2, Python, Gazebo, MoveIt 2, RViz2, URDF and Xacro.
+
 ### 🩺 BradyHand
 IoT-based smart glove designed to support the monitoring of hand movements associated with bradykinesia.
 
