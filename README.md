@@ -59,7 +59,7 @@ Basketball recruitment web platform focused on connecting players and opportunit
 
 ## Connect with me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](TU_LINKEDIN)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/santiago-david-l%C3%B3pez-cazar-504584348/)
 
 ---
 
